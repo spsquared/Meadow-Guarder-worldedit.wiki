@@ -5,5 +5,6 @@ Welcome to the Meadow-Guarder wiki!
 ## MOD STUFF
 
 To use the mod, you have to use debug commands to gain access to the worldedit brush and wand.
-self.inventory.addItem('worldedit_brush')
-self.inventory.addItem('worldedit_wand')
+
+`self.inventory.addItem('worldedit_brush')`<br>
+`self.inventory.addItem('worldedit_wand')`
