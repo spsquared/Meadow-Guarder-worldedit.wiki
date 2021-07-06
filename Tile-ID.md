@@ -1,3 +1,4 @@
+Each tile has a number, and we've written an ID system that contains most of the tiles.
 | Tile ID | number |
 | ------- | ------ |
 | water_outertopleft | 2 |
