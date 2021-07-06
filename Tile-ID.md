@@ -1,4 +1,6 @@
 Each tile has a number, and we've written an ID system that contains most of the tiles.
+We will be making a graphical tile selector in the future, but that remains to be done.
+
 | Tile ID | number |
 | ------- | ------ |
 | water_outertopleft | 2 |
